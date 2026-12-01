@@ -1,0 +1,9 @@
+{
+  "name": "promebel21",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ProMebel21 furniture shop",
+  "scripts": {
+    "dev": "vercel dev"
+  }
+}
